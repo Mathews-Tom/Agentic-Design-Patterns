@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mathews-tom-agentic-design-patterns-badge.png)](https://mseep.ai/app/mathews-tom-agentic-design-patterns)
+
 # Agentic Design Patterns
 
 This repository contains the full text of the book "Agentic Design Patterns" by Antonio Gulli and Mauro Sauco. The content has been compiled and organized by Tom Mathews  for easy access and reference for the community.
